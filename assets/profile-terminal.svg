@@ -1,4 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
+  <style>
+    .cursor { animation: blink 1.3s step-end infinite; }
+    .steam { animation: rise 3s ease-in-out infinite; }
+    .steam-right { animation-delay: 350ms; }
+    .online { animation: glow 3.2s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes rise {
+      0%, 100% { transform: translateY(0); opacity: .6; }
+      50% { transform: translateY(-7px); opacity: 1; }
+    }
+    @keyframes glow { 50% { opacity: .42; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .steam, .online { animation: none; }
+    }
+  </style>
   <title id="title">Agustín Orieta — c4feina</title>
   <desc id="desc">Cabecera con estética de terminal. Backend y soporte IT, Buenos Aires.</desc>
   <rect x="1" y="1" width="958" height="234" rx="19" fill="#101917" stroke="#38524a" stroke-width="2"/>
@@ -6,16 +21,19 @@
   <path d="M2 45h956" stroke="#38524a"/>
   <circle cx="26" cy="23" r="4.5" fill="#ce8c6d"/>
   <circle cx="42" cy="23" r="4.5" fill="#d7b677"/>
-  <circle cx="58" cy="23" r="4.5" fill="#84c5ab"/>
+  <circle class="online" cx="58" cy="23" r="4.5" fill="#84c5ab"/>
   <g font-family="ui-monospace, Consolas, monospace">
     <text x="79" y="28" font-size="13" fill="#adccbe">c4feina@dev: ~/perfil</text>
     <text x="39" y="84" font-size="17" fill="#9ce1c4">$ whoami</text>
+    <rect class="cursor" x="116" y="71" width="8" height="15" rx="1" fill="#9ce1c4"/>
     <text x="38" y="138" font-size="55" font-weight="700" letter-spacing="-2" fill="#f0f6f1">Agustín Orieta</text>
     <text x="41" y="177" font-size="22" fill="#c3ddcf">Backend / Soporte IT</text>
     <text x="41" y="207" font-size="15" fill="#a1c2b4">Buenos Aires, Argentina</text>
   </g>
   <g transform="translate(777 84)" fill="none" stroke="#d7b677" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M16 40h65v23a27 27 0 0 1-27 27H43a27 27 0 0 1-27-27Z"/>
-    <path d="M81 47h13a12 12 0 0 1 0 24H80M8 100h91M37 29c-9-10 8-12 1-23m18 23c-9-10 8-12 1-23"/>
+    <path d="M81 47h13a12 12 0 0 1 0 24H80M8 100h91"/>
+    <path class="steam" d="M37 29c-9-10 8-12 1-23"/>
+    <path class="steam steam-right" d="M55 29c-9-10 8-12 1-23"/>
   </g>
 </svg>

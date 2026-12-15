@@ -1,10 +1,10 @@
-<img src="assets/profile-terminal.svg" width="100%" alt="Agustín Orieta · c4feina · Backend y soporte IT">
+<img src="assets/profile-terminal.svg" width="100%" alt="c4feina · Backend, pentester web y soporte IT">
 
 ## `c4feina@dev:~$ whoami`
 
-Soy **Agustín Orieta**, de Buenos Aires. Desarrollo aplicaciones web por mi cuenta y trabajé en soporte IT, atendiendo usuarios y resolviendo problemas de equipos, redes y backups.
+Me dicen **cafe o c4feina**, soy de Buenos Aires. Desarrollo aplicaciones web por mi cuenta, hago pentesting y bug bounty y tambien soporte IT.
 
-Me gusta entender qué pasa detrás de una aplicación, desde cómo responde una API hasta por qué falla un servicio. Estoy cursando la formación Full Stack en Fundación Pescar y busco sumarme a un equipo de backend.
+Me gusta entender qué pasa detrás de un sistema, una aplicación, y todo lo que pase dentro de una computadora. Desde cómo responde una API hasta por qué falla un servicio o ver que tan seguro es. Curso formaciones en Full Stack y tambien estudio Lic. Informatica.
 
 ## `c4feina@dev:~$ ls proyectos/`
 
@@ -66,7 +66,7 @@ Me gusta entender qué pasa detrás de una aplicación, desde cómo responde una
   <img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="42" height="42" alt="Kubernetes" title="Kubernetes">
 </p>
 
-También practico seguridad web en laboratorios de Hack The Box.
+También practico constantemente en Hack The Box y formandome en FreeCodeCamp.
 
 ## `c4feina@dev:~$ cat contacto.txt`
 

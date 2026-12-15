@@ -1,69 +1,28 @@
-<!-- HEADER -->
-<div align="center">
+<img src="assets/profile-terminal.svg" width="100%" alt="Agustín Orieta · c4feina · Backend y soporte IT">
 
-<pre align="center">
-     ███  █  █  █████ █████ ███ █   █  ███  
-   █     █  █  █     █      █  ██  █ █   █  
-  █     █████ ████  ████   █  █ █ █ █████   
- █        █  █     █      █  █  ██ █   █    
- ███     █  █     █████ ███ █   █ █   █   
-</pre>
+## `c4feina@dev:~$ whoami`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=22F700&width=435&lines=%3E+pentesting+web+;%3E+backend+developer;%3E++cybersecurity+student;%3E+bug+hunter+%2F+htb+labs)](https://git.io/typing-svg)
+Soy **Agustín Orieta**, de Buenos Aires. Desarrollo aplicaciones web por mi cuenta y trabajé en soporte IT, atendiendo usuarios y resolviendo problemas de equipos, redes y backups.
 
-![cyan-divider](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
+Me gusta entender qué pasa detrás de una aplicación, desde cómo responde una API hasta por qué falla un servicio. Estoy cursando la formación Full Stack en Fundación Pescar y busco sumarme a un equipo de backend.
 
-</div>
+## `c4feina@dev:~$ ls proyectos/`
 
----
+| Proyecto | Qué hice |
+| --- | --- |
+| [SecureDesk API](https://github.com/c4feina/SecureDesk-API) | API REST en C# y ASP.NET Core para crear, consultar y actualizar tickets de soporte. |
+| [LinkStash](https://github.com/c4feina/linkstash-en-django) | App con Django y SQLite para guardar, buscar y eliminar enlaces. |
+| [NetInventory](https://github.com/c4feina/NetInventory) | Inventario de dispositivos de red por consola, hecho en Java. |
+| [cafetch](https://github.com/c4feina/cafetch) | Una CLI en Go para mostrar información del sistema en Linux. |
 
-<!-- WHOAMI -->
-![IDENTITY.SYS](https://img.shields.io/badge/IDENTITY.SYS-00B8D9?style=for-the-badge&labelColor=0d1117)
+## `c4feina@dev:~$ cat stack.txt`
 
-```json
-{
-  "handle"      : "c4feina",
-  "sector"      : "Argentina",
-  "life"        : "hacking",
-  "stage"       : "cybersecurity track / backend dev — in progress",
-  "focus"       : "pentesting web, java / spring, systems security",
-  "status"      : "learning :: building"
-}
-```
+**Backend:** Python (FastAPI y Django), Java, C#, APIs REST y SQL.  
+**Herramientas:** Linux, Git, Docker, PostgreSQL y Bash.  
+**En formación:** Spring Boot, ASP.NET Core y Node.js.
 
----
+También practico seguridad web en laboratorios de Hack The Box.
 
-<!-- ARSENAL -->
-![ARSENAL.LOADOUT](https://img.shields.io/badge/ARSENAL.LOADOUT-00B8D9?style=for-the-badge&labelColor=0d1117)
+## `c4feina@dev:~$ cat contacto.txt`
 
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=py,nodejs,golang,linux,java,bash,docker,git&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
----
-
-<!-- CONTACT -->
-![UPLINK.CHANNELS](https://img.shields.io/badge/UPLINK.CHANNELS-00B8D9?style=for-the-badge&labelColor=0d1117)
-
-```
-Login   :: c4feina                                        
-Plan    :: break it → understand it → rebuild it better
-
-[Email]  :: c4feina@proton.me
-[GitHub] :: github.com/c4feina
-[LinkedIN] :: linkedin.in/aorieta
-```
-
-<div align="center">
-
-```
-// transmission ends // grid status: nominal //
-```
-
-![neon-divider](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/aorieta/) · [Correo](mailto:c4feina@proton.me)

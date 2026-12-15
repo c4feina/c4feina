@@ -1,39 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="296" viewBox="0 0 840 296" role="img" aria-labelledby="title desc">
+  <title id="title">Agustín Orieta · c4feina</title>
+  <desc id="desc">Terminal de c4feina. Backend, pentesting web y soporte IT. Buenos Aires, Argentina.</desc>
+  <defs>
+    <clipPath id="window">
+      <rect x="57" y="9" width="726" height="204" rx="15"/>
+    </clipPath>
+    <linearGradient id="sweep">
+      <stop stop-color="#92d8bc" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#92d8bc" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#92d8bc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divider"><rect x="58" y="279" width="724" height="4"/></clipPath>
+  </defs>
   <style>
     .cursor { animation: blink 1.3s step-end infinite; }
-    .steam { animation: rise 3s ease-in-out infinite; }
-    .steam-right { animation-delay: 350ms; }
-    .online { animation: glow 3.2s ease-in-out infinite; }
+    .sweep { animation: scan 5s ease-in-out infinite; }
+    .caption { fill: #9fbbb1; }
+    .roles { fill: #d5e8df; }
     @keyframes blink { 50% { opacity: 0; } }
-    @keyframes rise {
-      0%, 100% { transform: translateY(0); opacity: .6; }
-      50% { transform: translateY(-7px); opacity: 1; }
+    @keyframes scan {
+      0% { transform: translateX(-120px); opacity: 0; }
+      15%, 80% { opacity: 1; }
+      100% { transform: translateX(760px); opacity: 0; }
     }
-    @keyframes glow { 50% { opacity: .42; } }
+    @media (prefers-color-scheme: light) {
+      .caption { fill: #465c54; }
+      .roles { fill: #1c322a; }
+    }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .steam, .online { animation: none; }
+      .cursor, .sweep { animation: none; }
+      .sweep { opacity: 0; }
     }
   </style>
-  <title id="title">Agustín Orieta — c4feina</title>
-  <desc id="desc">Cabecera con estética de terminal. Backend y soporte IT, Buenos Aires.</desc>
-  <rect x="1" y="1" width="958" height="234" rx="19" fill="#101917" stroke="#38524a" stroke-width="2"/>
-  <path d="M20 1h920a19 19 0 0 1 19 19v25H1V20A19 19 0 0 1 20 1Z" fill="#192923"/>
-  <path d="M2 45h956" stroke="#38524a"/>
-  <circle cx="26" cy="23" r="4.5" fill="#ce8c6d"/>
-  <circle cx="42" cy="23" r="4.5" fill="#d7b677"/>
-  <circle class="online" cx="58" cy="23" r="4.5" fill="#84c5ab"/>
-  <g font-family="ui-monospace, Consolas, monospace">
-    <text x="79" y="28" font-size="13" fill="#adccbe">c4feina@dev: ~/perfil</text>
-    <text x="39" y="84" font-size="17" fill="#9ce1c4">$ whoami</text>
-    <rect class="cursor" x="116" y="71" width="8" height="15" rx="1" fill="#9ce1c4"/>
-    <text x="38" y="138" font-size="55" font-weight="700" letter-spacing="-2" fill="#f0f6f1">Agustín Orieta</text>
-    <text x="41" y="177" font-size="22" fill="#c3ddcf">Backend / Soporte IT</text>
-    <text x="41" y="207" font-size="15" fill="#a1c2b4">Buenos Aires, Argentina</text>
+
+  <g clip-path="url(#window)">
+    <rect x="57" y="9" width="726" height="204" fill="#0c1110"/>
+    <rect x="57" y="9" width="726" height="39" fill="#151c1a"/>
+    <path d="M57 48h726" stroke="#293631"/>
   </g>
-  <g transform="translate(777 84)" fill="none" stroke="#d7b677" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M16 40h65v23a27 27 0 0 1-27 27H43a27 27 0 0 1-27-27Z"/>
-    <path d="M81 47h13a12 12 0 0 1 0 24H80M8 100h91"/>
-    <path class="steam" d="M37 29c-9-10 8-12 1-23"/>
-    <path class="steam steam-right" d="M55 29c-9-10 8-12 1-23"/>
+  <rect x="57.5" y="9.5" width="725" height="203" rx="14.5" fill="none" stroke="#3b4e47"/>
+  <circle cx="81" cy="29" r="4.5" fill="#b27f70"/>
+  <circle cx="97" cy="29" r="4.5" fill="#bda574"/>
+  <circle cx="113" cy="29" r="4.5" fill="#85ac9d"/>
+
+  <g font-family="ui-monospace, Consolas, 'Liberation Mono', monospace">
+    <text x="420" y="34" text-anchor="middle" font-size="15" fill="#a2b9b0">c4feina@dev: ~/perfil</text>
+    <text x="88" y="84" font-size="18" fill="#9ce1c4">c4feina@dev:~$ <tspan fill="#e5eeea">whoami</tspan></text>
+    <text x="86" y="138" font-size="44" font-weight="700" fill="#f1f7f4">Agustín Orieta</text>
+    <text x="88" y="182" font-size="18" fill="#9ce1c4">c4feina@dev:~$</text>
+    <rect class="cursor" x="249" y="168" width="10" height="17" rx="1" fill="#9ce1c4"/>
+  </g>
+
+  <g text-anchor="middle" font-family="system-ui, 'Segoe UI', sans-serif">
+    <text class="roles" x="420" y="244" font-size="22" font-weight="650">Backend · Pentesting web · Soporte IT</text>
+    <text class="caption" x="420" y="268" font-size="16">Buenos Aires, Argentina</text>
+  </g>
+  <path d="M58 281h724" stroke="#78988a" stroke-opacity=".35"/>
+  <g clip-path="url(#divider)">
+    <rect class="sweep" x="58" y="279" width="103" height="4" fill="url(#sweep)"/>
   </g>
 </svg>

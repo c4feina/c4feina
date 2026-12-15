@@ -1,4 +1,4 @@
-<img src="assets/profile-terminal.svg" width="100%" alt="c4feina · Backend, pentester web y soporte IT">
+<img src="assets/profile-c4feina.svg" width="100%" alt="C4FEINA · Backend, pentester web y soporte IT">
 
 ## `c4feina@dev:~$ whoami`
 

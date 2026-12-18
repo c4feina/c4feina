@@ -6,6 +6,8 @@ Me dicen **cafe o c4feina**, soy de Buenos Aires. Desarrollo aplicaciones web po
 
 Me gusta entender qué pasa detrás de un sistema, una aplicación, y todo lo que pase dentro de una computadora. Desde cómo responde una API hasta por qué falla un servicio o ver que tan seguro es. Curso formaciones en Full Stack y tambien estudio Lic. Informatica.
 
+[Ver portfolio](https://c4feina-os.pages.dev/)
+
 ## `c4feina@dev:~$ ls proyectos/`
 
 | Proyecto | Qué hice |
